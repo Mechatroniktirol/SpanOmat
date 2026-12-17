@@ -1,4 +1,4 @@
-const CACHE_NAME = "SpanOmat-v4";
+const CACHE_NAME = "SpanOmat-v5";
 
 self.addEventListener("install", event => {
   event.waitUntil(
