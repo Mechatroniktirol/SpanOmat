@@ -1,6 +1,7 @@
 const CACHE_NAME = "SpanOmat-v5";
 
 self.addEventListener("install", event => {
+  self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache => {
       return cache.addAll([
@@ -8,7 +9,8 @@ self.addEventListener("install", event => {
         "./index.html",
         "./manifest.json",
         "./icon-192.png",
-        "./icon-512.png"
+        "./icon-512.png",
+        "./qr.png"
       ]);
     })
   );
